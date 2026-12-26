@@ -2,8 +2,8 @@ const defaultTheme = require('tailwindcss/defaultTheme')
 const plugin       = require('tailwindcss/plugin')
 
 module.exports = {
-  purge: [
-    './source/**/*.md', './source/**/*.php', './source/*.php'
+  content: [
+    './source/**/*.md', './source/**/*.php', './source/*.php', './source/_assets/js/*.js'
   ],
   theme: {
     extend: {
@@ -14,7 +14,7 @@ module.exports = {
     },
   },
   plugins: [
-    require('@tailwindcss/ui'),
+
     plugin(function({ addUtilities }) {
       const flexBasis = {
         '.flex-basis-full': {

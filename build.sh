@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-npm install
+npm ci --ignore-scripts
 composer install
 npm run production
 # cd docs
